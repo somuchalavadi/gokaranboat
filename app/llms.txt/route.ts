@@ -23,7 +23,7 @@ export function GET() {
     "",
     "## Activities",
     "",
-    ...seoPages.map((page) => line(page.h1, `/${page.slug}`, page.description)),
+    ...seoPages.filter((page) => page.slug !== "bioluminescence-gokarna").map((page) => line(page.h1, `/${page.slug}`, page.description)),
     "",
     "## Guides",
     "",

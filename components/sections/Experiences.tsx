@@ -37,7 +37,7 @@ export function Experiences() {
           Read more about
         </h3>
         <ul className="mt-2 flex flex-wrap gap-x-6">
-          {seoPages.map((page) => (
+          {seoPages.filter((page) => page.slug !== "bioluminescence-gokarna").map((page) => (
             <li key={page.slug}>
               <Link href={`/${page.slug}`} className="inline-flex min-h-11 items-center underline decoration-white/40 underline-offset-4 hover:decoration-white">
                 {page.linkLabel}

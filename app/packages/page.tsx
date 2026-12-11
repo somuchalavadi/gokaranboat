@@ -13,7 +13,7 @@ import { KeyFacts, LastUpdated } from "@/components/seo/Blocks";
 
 const meta = {
   title: "Gokarna Boat Trip Packages | Rudra Gokarna Adventures",
-  description: "Compare 2–4 hour boat packages from Gokarna Beach: sightseeing, kayaking, snorkelling, dolphin watching, fishing, bioluminescence and mangrove trips.",
+  description: "Compare 2–4 hour boat packages from Gokarna Beach: sightseeing, kayaking, snorkelling, dolphin watching, fishing and mangrove trips.",
   path: "/packages",
 };
 export const metadata: Metadata = pageMetadata(meta);

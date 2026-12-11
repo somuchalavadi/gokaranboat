@@ -38,7 +38,7 @@ const custom: KeyFact = { label: "Custom trips", value: "Couples, families, New 
 
 export const pageSummaries = {
   home: {
-    answerSummary: `Rudra Gokarna Adventures runs boat trips from Gokarna Beach in Karnataka. Trips last ${span} and include coastal sightseeing, dolphin watching, kayaking, snorkelling, a mystery cave, mangrove river trips, fishing and bioluminescence, plus custom trips for groups and occasions. Book on WhatsApp or by phone.`,
+    answerSummary: `Rudra Gokarna Adventures runs boat trips from Gokarna Beach in Karnataka. Trips last ${span} and include coastal sightseeing, dolphin watching, kayaking, snorkelling, a mystery cave, mangrove river trips and fishing, plus custom trips for groups and occasions. Book on WhatsApp or by phone.`,
     keyFacts: [
       { label: "Trips", value: joinList(packages.map((item) => `${item.name} (${item.durationHours} hours)`)) },
       fact("Pick-up point"),
@@ -52,7 +52,7 @@ export const pageSummaries = {
     updatedAt: "2026-11-18",
   },
   packages: {
-    answerSummary: `We run ${count} boat trip packages from Gokarna Beach, each ${span} long: Premium for the widest mix of activities, Standard for a shorter trip with sightseeing, the mystery cave and dolphin watching, Exclusive for fishing and bioluminescence, and River Trips for the mangroves. Prices are shared when you enquire.`,
+    answerSummary: `We run ${count} boat trip packages from Gokarna Beach, each ${span} long: Premium for the widest mix of activities, Standard for a shorter trip with sightseeing, the mystery cave and dolphin watching, Exclusive for fishing, and River Trips for the mangroves. Prices are shared when you enquire.`,
     keyFacts: [fact("Price"), fact("Duration"), fact("Departure times"), fact("Pick-up point"), fact("Minimum age"), fact("Season"), custom, booking],
     datePublished: "2026-11-13",
     updatedAt: "2026-11-18",

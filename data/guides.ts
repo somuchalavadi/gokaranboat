@@ -72,7 +72,7 @@ const hub: Guide = {
   title: "Gokarna Boat Trip Guide | Rudra Gokarna Adventures",
   description: "Plan a boat trip from Gokarna Beach: which trip to choose, how long trips last, prices, pick-up, safety, what to bring and the best time for dolphins.",
   primaryKeyword: "Gokarna boat trip",
-  answerSummary: `Boat trips from Gokarna Beach last ${span}. Choose by what you want to do: the Premium Package covers the most, Standard is shorter, Exclusive is for fishing and bioluminescence, and River Trips go into the mangroves. Prices and dates are confirmed on WhatsApp.`,
+  answerSummary: `Boat trips from Gokarna Beach last ${span}. Choose by what you want to do: the Premium Package covers the most, Standard is shorter, Exclusive is for fishing, and River Trips go into the mangroves. Prices and dates are confirmed on WhatsApp.`,
   keyFacts: [
     { label: "Trips", value: joinList(packages.map((item) => `${item.name} (${item.durationHours} hours)`)) },
     pickupFact,
@@ -85,7 +85,7 @@ const hub: Guide = {
       id: "choose",
       heading: "Which boat trip should you choose?",
       paragraphs: [
-        `Choosing a boat trip in Gokarna comes down to what your group wants from the day. We run ${["no", "one", "two", "three", "four", "five", "six"][packages.length] ?? packages.length} trips from Gokarna Beach, each built around different activities, from ${Math.min(...hours)}-hour sightseeing to a ${Math.max(...hours)}-hour fishing and bioluminescence trip. Here's what each one includes and who it suits.`,
+        `Choosing a boat trip in Gokarna comes down to what your group wants from the day. We run ${["no", "one", "two", "three", "four", "five", "six"][packages.length] ?? packages.length} trips from Gokarna Beach, each built around different activities, from ${Math.min(...hours)}-hour sightseeing to a ${Math.max(...hours)}-hour fishing trip. Here's what each one includes and who it suits.`,
       ],
       list: packages.map((item) => `${item.name} (${item.durationHours} hours): ${item.description} Best for: ${item.bestFor.charAt(0).toLowerCase()}${item.bestFor.slice(1)}`),
       links: [{ href: "/packages", label: "Compare every package" }],
@@ -157,9 +157,9 @@ const hub: Guide = {
       id: "more",
       heading: "Night, river and private trips",
       paragraphs: [
-        "Beyond the coastal trips, the Exclusive Package covers fishing and a bioluminescence trip, River Trips head into the mangroves by boat and kayak, and private trips are planned around couples, families and celebrations.",
+        "Beyond the coastal trips, the Exclusive Package covers fishing, River Trips head into the mangroves by boat and kayak, and private trips are planned around couples, families and celebrations.",
       ],
-      links: [landing("bioluminescence-gokarna"), landing("fishing-trip-gokarna"), landing("mangrove-river-trip-gokarna"), landing("kayaking-in-gokarna"), landing("snorkelling-in-gokarna"), landing("private-boat-gokarna")],
+      links: [landing("fishing-trip-gokarna"), landing("mangrove-river-trip-gokarna"), landing("kayaking-in-gokarna"), landing("snorkelling-in-gokarna"), landing("private-boat-gokarna")],
     },
   ],
   faqs: [

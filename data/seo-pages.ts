@@ -344,9 +344,9 @@ export const seoPages: readonly SeoPage[] = [
     h1: "Fishing trip in Gokarna",
     linkLabel: "Fishing trips in Gokarna",
     title: "Fishing Trip in Gokarna by Boat | Rudra Gokarna",
-    description: "Go fishing on the 4-hour Exclusive boat trip from Gokarna Beach, which also includes a bioluminescence trip. Prices on enquiry.",
+    description: "Go fishing on the 4-hour Exclusive boat trip from Gokarna Beach. Prices on enquiry.",
     primaryKeyword: "fishing trip Gokarna",
-    answerSummary: `Rudra Gokarna Adventures runs fishing trips in Gokarna as part of the ${nameWithHours("exclusive")}, which also includes a bioluminescence trip. Trips start from Gokarna Beach. Ask us about timing and conditions for your date; prices are shared when you enquire on WhatsApp or by phone.`,
+    answerSummary: `Rudra Gokarna Adventures runs fishing trips in Gokarna as part of the ${nameWithHours("exclusive")}. Trips start from Gokarna Beach. Ask us about timing and conditions for your date; prices are shared when you enquire on WhatsApp or by phone.`,
     packageIds: ["exclusive"],
     highlightIds: ["fishing-trips"],
     keyFacts: keyFacts(["exclusive"], carry),
@@ -356,7 +356,7 @@ export const seoPages: readonly SeoPage[] = [
         heading: "What you'll do",
         paragraphs: [
           `A fishing trip in Gokarna with us is part of the ${byId("exclusive").name}: ${byId("exclusive").durationHours} hours on the water from Gokarna Beach.`,
-          `Fishing is the heart of the ${byId("exclusive").name}, a ${byId("exclusive").durationHours}-hour trip that pairs ${joinList(lower(byId("exclusive").highlights))}. It's our longest package, built for people who want time out on the water rather than a quick tour.`,
+          `Fishing is the heart of the ${byId("exclusive").name}, a ${byId("exclusive").durationHours}-hour trip that includes ${joinList(lower(byId("exclusive").highlights))}. It's our longest package, built for people who want time out on the water rather than a quick tour.`,
           "Fishing from a boat is a patient pastime: there are quiet stretches and sudden bursts of action. Keep your line steady, be patient, and don't be disappointed by a slow day: fish don't keep schedules.",
         ],
       },
@@ -376,7 +376,7 @@ export const seoPages: readonly SeoPage[] = [
     faqs: [
       {
         question: "Which trip includes fishing in Gokarna?",
-        answer: `Fishing is part of the ${nameWithHours("exclusive")}, our longest trip from Gokarna Beach, which also includes a bioluminescence trip. It's built for people who want unhurried time on the water rather than a quick tour. Ask us about timing and conditions for your date when you enquire on WhatsApp.`,
+        answer: `Fishing is part of the ${nameWithHours("exclusive")}, our longest trip from Gokarna Beach. It's built for people who want unhurried time on the water rather than a quick tour. Ask us about timing and conditions for your date when you enquire on WhatsApp.`,
       },
       { question: "Is fishing tackle provided?", answer: null }, // TODO(owner)
       { question: "How much is a fishing trip in Gokarna?", answer: priceAnswer("the Exclusive Package, which includes fishing,") },
@@ -385,7 +385,7 @@ export const seoPages: readonly SeoPage[] = [
         answer: `Tell us your fishing experience when you enquire, and we'll advise whether the ${byId("exclusive").name} suits you. Fishing from a boat is a patient pastime, with quiet stretches and sudden bursts of action, so beginners mainly need patience. Ask us whether tackle and bait are provided.`,
       },
     ],
-    relatedSlugs: ["bioluminescence-gokarna", "private-boat-gokarna", "mangrove-river-trip-gokarna"],
+    relatedSlugs: ["private-boat-gokarna", "mangrove-river-trip-gokarna"],
     heroImage: { src: "/images/stock/fishing-harbour.webp", width: 1600, height: 1200, alt: "A brightly painted fishing boat on a sandy beach with the sea behind (illustrative photo)" },
     gallery: [],
     whatsappMessage: "Hi, I'd like to ask about a fishing trip (Exclusive package).",
@@ -509,7 +509,7 @@ export const seoPages: readonly SeoPage[] = [
           "New Year boat trips are planned on request, like other celebrations. Tell us your group size, the date and what you have in mind on WhatsApp or by phone, and we'll come back with what's possible and the price. Trips always depend on sea and weather conditions.",
       },
     ],
-    relatedSlugs: ["bioluminescence-gokarna", "dolphin-watching-gokarna", "mangrove-river-trip-gokarna"],
+    relatedSlugs: ["dolphin-watching-gokarna", "mangrove-river-trip-gokarna"],
     heroImage: { src: "/images/rudra-hero.jpeg", width: 1600, height: 1200, alt: "The Rudra Gokarna on calm water off the Gokarna coast, with guests on deck" },
     gallery: [{ src: "/images/rudra-coast.jpeg", width: 864, height: 1152, alt: "The Rudra Gokarna on calm water, seen from a rocky Gokarna shore between trees" }],
     whatsappMessage: "Hi, I'd like to plan a private boat trip in Gokarna.",
@@ -529,7 +529,6 @@ export const landingForHighlight: Partial<Record<HighlightId, SeoPageSlug>> = {
   snorkelling: "snorkelling-in-gokarna",
   "mangrove-views": "mangrove-river-trip-gokarna",
   "fishing-trips": "fishing-trip-gokarna",
-  bioluminescence: "bioluminescence-gokarna",
 };
 
 export function linkLabel(slug: SeoPageSlug) {

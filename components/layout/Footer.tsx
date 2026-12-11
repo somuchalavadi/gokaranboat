@@ -68,7 +68,7 @@ export function Footer() {
             Things to do
           </h2>
           <ul className="mt-3 grid">
-            {seoPages.map((page) => (
+            {seoPages.filter((page) => page.slug !== "bioluminescence-gokarna").map((page) => (
               <li key={page.slug}>
                 <Link href={`/${page.slug}`} className={linkClass}>
                   {page.linkLabel}

@@ -19,7 +19,7 @@ export const business = {
   slogan: null as string | null, // TODO(owner): an official slogan, if you use one.
   // Used in structured data only.
   areaServed: ["Gokarna", "Uttara Kannada, Karnataka"],
-  knowsAbout: ["Boat trips", "Dolphin watching", "Kayaking", "Snorkelling", "Mangrove river trips", "Fishing trips", "Bioluminescence trips", "Gokarna coastline"],
+  knowsAbout: ["Boat trips", "Dolphin watching", "Kayaking", "Snorkelling", "Mangrove river trips", "Fishing trips", "Gokarna coastline"],
 };
 
 export const contact = {
@@ -155,13 +155,13 @@ export const packages: readonly TripPackage[] = [
     featured: false,
     badge: null,
     image: { src: "/images/stock/exclusive.webp", width: 1539, height: 1200, alt: "Dark shoreline at night with points of blue light glowing in the water" },
-    highlights: ["fishing-trips", "bioluminescence"],
+    highlights: ["fishing-trips"],
     price: null, // TODO(owner): "From" price in ₹ per person.
     maxGuests: null, // TODO(owner): maximum guests for this trip.
     timings: null, // TODO(owner): departure times, e.g. "7:00, 10:00 and 15:00".
     minAge: null, // TODO(owner): minimum age for children on this trip.
-    description: "A four-hour trip built around fishing and a bioluminescence trip.",
-    bestFor: "Fishing fans and anyone curious about bioluminescence.",
+    description: "A four-hour trip built around fishing.",
+    bestFor: "Fishing fans.",
     message: "Hi, I'm interested in the Exclusive package.",
   },
   {
@@ -336,7 +336,7 @@ export const about = {
     "Choose a listed trip or tell us what you want to see. Custom trips for couples, families, New Year and other occasions are planned on request.",
   ],
   canonical:
-    "Rudra Gokarna Adventures runs boat trips from Gokarna Beach in Gokarna, Karnataka, aboard The Rudra Gokarna, a navy-and-white boat with an open upper deck and a covered cabin. Trips last two to four hours and include sightseeing along the coast, dolphin watching, kayaking, snorkelling, a mystery cave, mangrove river trips, fishing and bioluminescence trips, plus custom trips for couples, families and celebrations.",
+    "Rudra Gokarna Adventures runs boat trips from Gokarna Beach in Gokarna, Karnataka, aboard The Rudra Gokarna, a navy-and-white boat with an open upper deck and a covered cabin. Trips last two to four hours and include sightseeing along the coast, dolphin watching, kayaking, snorkelling, a mystery cave, mangrove river trips and fishing trips, plus custom trips for couples, families and celebrations.",
   image: { src: "/images/rudra-hero.jpeg", width: 1600, height: 1200, alt: "The Rudra Gokarna on calm water off the Gokarna coast, with guests on deck" },
   cta: { label: "Meet the boat", href: "/#boat" },
 };
@@ -478,7 +478,7 @@ export const commonAnswers = {
 export const faq: readonly { question: string; answer: string | null }[] = [
   {
     question: "Which package suits us?",
-    answer: `Choose by what you want to do. Premium (${byId.premium.durationHours} hours) covers the most, including kayaking, snorkelling, swimming and dolphin watching. Standard (${byId.standard.durationHours} hours) is shorter, with sightseeing, the mystery cave and dolphins. Exclusive (${byId.exclusive.durationHours} hours) is for fishing and bioluminescence, and River Trips (${byId.river.durationHours} hours) are for the mangroves. Send your group and date on WhatsApp for advice.`,
+    answer: `Choose by what you want to do. Premium (${byId.premium.durationHours} hours) covers the most, including kayaking, snorkelling, swimming and dolphin watching. Standard (${byId.standard.durationHours} hours) is shorter, with sightseeing, the mystery cave and dolphins. Exclusive (${byId.exclusive.durationHours} hours) is for fishing, and River Trips (${byId.river.durationHours} hours) are for the mangroves. Send your group and date on WhatsApp for advice.`,
   },
   {
     question: "How long is each trip?",
@@ -487,7 +487,7 @@ export const faq: readonly { question: string; answer: string | null }[] = [
   { question: "What does a River Trip involve?", answer: "" },
   {
     question: "What is the Exclusive Package?",
-    answer: `The Exclusive Package is our longest trip: ${byId.exclusive.durationHours} hours from Gokarna Beach, built around fishing and a bioluminescence trip. Bioluminescence is a natural glow in the water that depends on the season, the sea and the night, so it can't be guaranteed. Ask us about timing and conditions for your date.`,
+    answer: `The Exclusive Package is our longest trip: ${byId.exclusive.durationHours} hours from Gokarna Beach, built around fishing. Ask us about timing and conditions for your date.`,
   },
   { question: "Where do the boat trips start?", answer: "" },
   {
@@ -498,7 +498,7 @@ export const faq: readonly { question: string; answer: string | null }[] = [
   { question: "Can non-swimmers join a boat trip?", answer: "" },
   {
     question: "What happens if the weather is bad?",
-    answer: `Trips depend on sea and weather conditions, so check with us if the forecast looks uncertain. Message us on WhatsApp or call ${contact.phones[0].display} before your trip. Wildlife sightings and bioluminescence also depend on conditions and are never guaranteed, and calm, clear days make dolphins and underwater views easier to see.`,
+    answer: `Trips depend on sea and weather conditions, so check with us if the forecast looks uncertain. Message us on WhatsApp or call ${contact.phones[0].display} before your trip. Wildlife sightings also depend on conditions and are never guaranteed, and calm, clear days make dolphins and underwater views easier to see.`,
   },
   {
     question: "How do we book a trip?",
@@ -698,7 +698,7 @@ export const termsPage: InfoPage = {
   title: "Terms of Booking | Rudra Gokarna Adventures",
   description: "How booking a boat trip with Rudra Gokarna Adventures works: confirmation on WhatsApp, weather-dependent trips, wildlife and cancellations.",
   answerSummary:
-    "These terms cover enquiries and bookings with Rudra Gokarna Adventures for boat trips from Gokarna Beach, Gokarna, Karnataka. In short: bookings are made and confirmed on WhatsApp or by phone, every trip depends on sea and weather conditions, and wildlife sightings and bioluminescence depend on nature, so they can't be guaranteed.",
+    "These terms cover enquiries and bookings with Rudra Gokarna Adventures for boat trips from Gokarna Beach, Gokarna, Karnataka. In short: bookings are made and confirmed on WhatsApp or by phone, every trip depends on sea and weather conditions, and wildlife sightings depend on nature, so they can't be guaranteed.",
   sections: [
     {
       id: "booking",
@@ -716,7 +716,7 @@ export const termsPage: InfoPage = {
     {
       id: "wildlife",
       heading: "Wildlife and natural events",
-      paragraphs: ["Dolphins are wild animals and bioluminescence is a natural event. Both depend on conditions, so neither can be guaranteed on any trip."],
+      paragraphs: ["Dolphins are wild animals. Sightings depend on conditions, so they cannot be guaranteed on any trip."],
     },
     {
       id: "safety",
