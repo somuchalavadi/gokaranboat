@@ -154,7 +154,7 @@ export const packages: readonly TripPackage[] = [
     durationHours: 4,
     featured: false,
     badge: null,
-    image: { src: "/images/stock/exclusive.webp", width: 1539, height: 1200, alt: "Dark shoreline at night with points of blue light glowing in the water" },
+    image: { src: "/images/stock/fishing-harbour.webp", width: 1600, height: 1200, alt: "A brightly painted fishing boat on a sandy beach with the sea behind (illustrative photo)" },
     highlights: ["fishing-trips"],
     price: null, // TODO(owner): "From" price in ₹ per person.
     maxGuests: null, // TODO(owner): maximum guests for this trip.
